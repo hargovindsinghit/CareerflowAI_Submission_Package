@@ -1,0 +1,8 @@
+Careerflow.ai — AI Auto-Apply Feature
+Technical Design Document
+Author: Hargovind Singh
+
+Executive summary
+AI Auto-Apply automates job applications by analyzing a user’s profile/resume and job descriptions, selecting appropriate roles, filling application fields, and tracking outcomes.
+
+(For full design doc, use the provided PDF/DOCX attached separately)

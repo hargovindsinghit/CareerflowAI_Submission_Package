@@ -1,0 +1,17 @@
+{
+  "users": {
+    "user-demo": {
+      "meta": {
+        "preferences": {
+          "keywords": [
+            "react",
+            "typescript"
+          ],
+          "location": "remote",
+          "apply_limit": 3
+        }
+      },
+      "applications": {}
+    }
+  }
+}
